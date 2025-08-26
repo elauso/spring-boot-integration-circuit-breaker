@@ -22,7 +22,7 @@ class UserService(
             { ex -> fallbackForFindUserById(userId, ex) })
 
     fun fallbackForFindUserById(userId: Long, ex: Throwable): UserDTO {
-        logger.debug("m=fallbackForFindUserById, msg=Circuit-breaker opened")
+        logger.debug("m=fallbackForFindUserById, msg=Circuit-breaker is opened")
         throw ServiceUnavailableException("The user client integration is not available")
     }
 }
