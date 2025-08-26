@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "/users/2"
+  },
+  "response": {
+    "status": 500,
+    "jsonBody": {
+      "error": "Internal Server Error",
+      "message": "Something went wrong"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

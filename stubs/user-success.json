@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "/users/1"
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "id": 1,
+      "name": "John",
+      "role": "admin"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

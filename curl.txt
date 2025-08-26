@@ -1,0 +1,2 @@
+
+curl -i -X POST -H "Content-Type: application/json" http://localhost:8080/api/orders -d '{"userId":1,"productCode":"6273e0fb-2f2b-4e9e-9f65-103a0e9292c4"}'
